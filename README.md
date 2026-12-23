@@ -1,4 +1,4 @@
-# eslint-plugin-todos [![npm version](https://badge.fury.io/js/eslint-plugin-todos.svg)](https://badge.fury.io/js/eslint-plugin-todos)
+# eslint-plugin-todos [Deprecated] [![npm version](https://badge.fury.io/js/eslint-plugin-todos.svg)](https://badge.fury.io/js/eslint-plugin-todos)
 
 Contains single rule that detects TODO (or similar) comments which are not documented inside issue tracker (eq. have a link to an existing issue).
 
